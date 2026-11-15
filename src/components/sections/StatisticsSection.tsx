@@ -15,7 +15,7 @@ export function StatisticsSection({ dict }: { dict: Dictionary }) {
             <div className="h-full rounded-2xl border border-ivory/15 bg-navy-surface p-6">
               <p className="text-sm font-semibold text-gold">{dict.statistics.followersQualifier}</p>
               <p className="mt-1 text-4xl font-semibold">
-                <AnimatedCounter value={10400} ariaLabel={`${dict.statistics.followersQualifier} 10,400`} />
+                <AnimatedCounter value={16500} ariaLabel={`${dict.statistics.followersQualifier} 16,500`} />
               </p>
               <p className="mt-2 text-sm font-medium text-ivory/80">{dict.statistics.followersLabel}</p>
               <p className="mt-3 text-sm leading-relaxed text-ivory/60">{dict.statistics.followersNote}</p>

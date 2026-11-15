@@ -19,7 +19,9 @@ export function AnimatedCounter({
   ariaLabel: string;
 }) {
   const shouldReduceMotion = useReducedMotion();
-  const [display, setDisplay] = useState(0);
+  // Start at the real value so the server-rendered HTML (what search engines and AI crawlers read)
+  // carries the true number; the count-up only runs in the browser once the counter scrolls into view.
+  const [display, setDisplay] = useState(value);
   const hasAnimated = useRef(false);
 
   const startAnimation = () => {

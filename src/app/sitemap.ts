@@ -30,6 +30,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: url("/btec-it/private-lessons"), lastModified: at(commercialUpdate) },
     { url: url("/videos"), lastModified: at(latest) },
     { url: url("/resources"), lastModified: at(latest) },
+    { url: url("/workshops"), lastModified: at("2026-11-15") },
   ];
 
   for (const p of projects.filter(isIndexableProject)) {

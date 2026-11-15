@@ -9605,6 +9605,36 @@
    ],
    "priority": "MEDIUM"
   },
+  "/workshops": {
+   "kind": "static",
+   "primaryQuery": "ورشات الأمن السيبراني أحمد دومي",
+   "secondaryQueries": [
+    "ورشة البصمة الرقمية أحمد دومي",
+    "ورشة حماية الحسابات والأجهزة والبيانات",
+    "أسبوع التوعية بالأمن السيبراني آفاق التكنولوجيا"
+   ],
+   "arabicVariants": [
+    "ورشات الأمن السيبراني أحمد دومي"
+   ],
+   "englishVariants": [],
+   "mixedVariants": [],
+   "intent": "NAVIGATIONAL",
+   "funnel": "TOFU",
+   "parentTopic": "BTEC IT",
+   "cannibalization": {
+    "risk": "LOW",
+    "sharesIntentWith": [],
+    "resolution": "none needed",
+    "notes": []
+   },
+   "title": "ورشات الأمن السيبراني والظهور الإعلامي | أحمد دومي",
+   "metaDescription": "ورشتان قدّمهما المهندس أحمد دومي ضمن أسبوع التوعية بالأمن السيبراني لفريق آفاق التكنولوجيا في تشرين الأول 2026، كما نشرتها وكالة عمان جو.",
+   "h1": "الورشات والظهور الإعلامي",
+   "recommendedAnchors": [
+    "ورشات الأمن السيبراني أحمد دومي"
+   ],
+   "priority": "MEDIUM"
+  },
   "/about": {
    "kind": "static",
    "primaryQuery": "من هو أحمد دومي",

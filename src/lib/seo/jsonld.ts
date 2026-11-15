@@ -351,3 +351,71 @@ export function serviceGraph(s: ServiceSchemaInput) {
 }
 
 export { accounts };
+
+export type WorkshopInput = {
+  id: string;
+  name: string;
+  description: string;
+  startDate: string;
+  endDate: string;
+  joinPlatform: string;
+};
+
+/**
+ * Past online workshops Ahmad delivered for an outside organiser. Facts come only from the organiser's own post and the published
+ * news report (both linked on the page); the thank-you certificates are shown on the page but deliberately not emitted as credentials.
+ */
+export function workshopsGraph(opts: {
+  path: string;
+  name: string;
+  description: string;
+  crumbs: Crumb[];
+  organizer: { name: string; url: string };
+  superEvent: string;
+  workshops: WorkshopInput[];
+  news: { headline: string; url: string; publisher: string; datePublished: string };
+}) {
+  const url = absoluteUrl(opts.path);
+  const newsNode = {
+    "@type": "NewsArticle",
+    "@id": `${url}#news`,
+    headline: opts.news.headline,
+    url: opts.news.url,
+    datePublished: opts.news.datePublished,
+    inLanguage: "ar",
+    publisher: { "@type": "Organization", name: opts.news.publisher },
+    mentions: { "@id": PERSON_ID },
+  };
+  const events = opts.workshops.map((w) => ({
+    "@type": "Event",
+    "@id": `${url}#${w.id}`,
+    name: w.name,
+    description: w.description,
+    startDate: w.startDate,
+    endDate: w.endDate,
+    inLanguage: "ar",
+    eventAttendanceMode: "https://schema.org/OnlineEventAttendanceMode",
+    eventStatus: "https://schema.org/EventScheduled",
+    location: { "@type": "VirtualLocation", name: w.joinPlatform },
+    organizer: { "@type": "Organization", name: opts.organizer.name, url: opts.organizer.url },
+    performer: { "@id": PERSON_ID },
+    superEvent: { "@type": "EventSeries", name: opts.superEvent, organizer: { "@type": "Organization", name: opts.organizer.name } },
+    subjectOf: { "@id": `${url}#news` },
+  }));
+  return graph(
+    {
+      "@type": "CollectionPage",
+      "@id": `${url}#page`,
+      url,
+      name: opts.name,
+      description: opts.description,
+      inLanguage: "ar",
+      isPartOf: { "@id": WEBSITE_ID },
+      about: { "@id": PERSON_ID },
+      mainEntity: { "@type": "ItemList", itemListElement: events.map((e, i) => ({ "@type": "ListItem", position: i + 1, item: { "@id": e["@id"] } })) },
+    },
+    ...events,
+    newsNode,
+    breadcrumbNode(opts.crumbs),
+  );
+}

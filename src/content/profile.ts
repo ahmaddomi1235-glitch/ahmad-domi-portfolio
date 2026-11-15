@@ -31,6 +31,11 @@ export const profile = {
     graduation: "2026",
   },
   achievements: [
+    {
+      ar: "قدّم ورشتين في «أسبوع التوعية بالأمن السيبراني» لفريق آفاق التكنولوجيا (تشرين الأول 2026)، ونشرت التغطية وكالة عمان جو الإخبارية.",
+      en: "Delivered two workshops in Afaq Tech Team's Cybersecurity Awareness Week (October 2026), covered by Amman Jo News.",
+      href: "/workshops",
+    },
     { ar: "المركز السابع على مستوى المملكة في مسابقة للأمن السيبراني بنظام CTF.", en: "Ranked 7th nationwide in a Cybersecurity CTF." },
     { ar: "بناء عدة منصات في مجال الأمن السيبراني.", en: "Built multiple cybersecurity platforms." },
     { ar: "المشاركة في مؤتمرات ومجتمعات تقنية متخصصة في الأمن السيبراني.", en: "Participated in cybersecurity conferences and technical communities." },

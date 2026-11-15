@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { GraduationCap, Trophy } from "lucide-react";
 import type { Dictionary } from "@/content/dictionary";
 import type { Locale } from "@/lib/i18n";
@@ -37,7 +38,13 @@ export function EducationSection({ locale, dict }: { locale: Locale; dict: Dicti
                 {profile.achievements.map((achievement) => (
                   <li key={achievement.en} className="flex gap-2 text-sm leading-relaxed text-ink">
                     <span className="mt-2 h-1 w-1 shrink-0 rounded-full bg-gold" aria-hidden="true" />
-                    {achievement[locale]}
+                    {"href" in achievement && achievement.href ? (
+                      <Link href={achievement.href} className="underline decoration-gold underline-offset-4 hover:text-navy">
+                        {achievement[locale]}
+                      </Link>
+                    ) : (
+                      achievement[locale]
+                    )}
                   </li>
                 ))}
               </ul>

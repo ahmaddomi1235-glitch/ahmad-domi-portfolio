@@ -20,7 +20,7 @@ export default function PrivateLessonsPage() {
   const intent = intentFor(lessonsPath)!;
   const units = getUnits();
   const description =
-    "دروس خصوصية في BTEC IT مع أحمد دومي، مدرّس BTEC IT في الأردن: أونلاين ووجاهيًا، بالعربي مع المصطلحات الإنجليزية، مع شرح وحدات BTEC IT وفهم متطلبات التقييم وكتابة التقارير.";
+    "دروس خصوصية في BTEC IT مع أحمد دومي، مدرّس BTEC IT في الأردن: أونلاين ووجاهيًا، بالعربي مع المصطلحات الإنجليزية، مع شرح وحدات BTEC IT وفهم متطلبات التقييم، ليكتب الطالب تقريره بنفسه.";
 
   return (
     <>
@@ -63,7 +63,7 @@ export default function PrivateLessonsPage() {
 
       <Section title="ماذا يشرح أحمد؟" id="subjects" className="pt-0">
         <p className="mb-4 max-w-3xl leading-8 text-ink/85">
-          المجالات التي يشرحها أحمد دومي هي وحدات BTEC IT التي تغطيها شروحاته المنشورة هنا، مع فهم مصطلحات التقييم وكتابة التقارير. هذه قائمة بمجالات التدريس وليست وعدًا بتوفّر كل موضوع
+          المجالات التي يشرحها أحمد دومي هي وحدات BTEC IT التي تغطيها شروحاته المنشورة هنا، مع فهم مصطلحات التقييم وكيف يكتب الطالب تقريره بنفسه. هذه قائمة بمجالات التدريس وليست وعدًا بتوفّر كل موضوع
           للحجز الفوري؛ لتأكيد الوحدة والمستوى المطلوبين تواصل قبل الحجز.
         </p>
         <ul className="grid gap-3 sm:grid-cols-2">
@@ -91,7 +91,7 @@ export default function PrivateLessonsPage() {
 
       <Section title="حدود الدروس" id="limits" className="pt-0">
         <ul className="list-disc space-y-2 ps-6 leading-8">
-          <li>الدروس شرح وإرشاد تعليمي؛ لا تُكتب فيها الأعمال المقيَّمة نيابة عن الطالب.</li>
+          <li>الدروس شرح وإرشاد تعليمي؛ أحمد لا يكتب التقارير ولا أي جزء من الأعمال المقيَّمة عن الطالب، بل يدقّق ما يكتبه الطالب ويعطيه ملاحظات.</li>
           <li>لا تضمن الدروس علامة معيّنة (Pass أو Merit أو Distinction).</li>
           <li>الدروس ليست معتمدة من Pearson ولا مرتبطة بها رسميًا.</li>
         </ul>
@@ -103,7 +103,7 @@ export default function PrivateLessonsPage() {
           <Link href="/btec-it-card" className="font-medium text-navy underline decoration-gold underline-offset-4">
             بطاقة أحمد دومي التعليمية لـ BTEC IT
           </Link>
-          ، ومراجعة تقارير الطلاب مشمولة معها. وللتعرّف على أسلوب الشرح قبل الحجز شاهد{" "}
+          ، ويشمل معها تدقيق التقرير الذي يكتبه الطالب بنفسه (ملاحظات فقط). وللتعرّف على أسلوب الشرح قبل الحجز شاهد{" "}
           <Link href="/videos" className="font-medium text-navy underline decoration-gold underline-offset-4">
             فيديوهاته المجانية
           </Link>{" "}

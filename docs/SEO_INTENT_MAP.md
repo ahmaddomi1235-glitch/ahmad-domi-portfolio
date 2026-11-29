@@ -29,7 +29,7 @@ Titles: intent first, then topic, then BTEC context, then the author. Budget ≤
 | `/` | أحمد دومي مدرس BTEC IT | NAVIGATIONAL | BOFU | HIGH | LOW | أحمد دومي \| Ahmad Domi — مدرّس BTEC IT في الأردن |
 | `/about` | من هو أحمد دومي | NAVIGATIONAL | BOFU | MEDIUM | LOW | عن أحمد دومي: مدرّس BTEC IT ومهندس أمن سيبراني من إربد \| أحمد دومي |
 | `/btec-calculator` | حاسبة معدل BTEC | TOOL | BOFU | HIGH | MEDIUM | حاسبة معدل BTEC للتوجيهي الأردني \| أحمد دومي |
-| `/btec-it-card` | بطاقة BTEC IT | COMMERCIAL | BOFU | HIGH | LOW | بطاقة أحمد دومي التعليمية BTEC IT مع مراجعة التقارير \| أحمد دومي |
+| `/btec-it-card` | بطاقة BTEC IT | COMMERCIAL | BOFU | HIGH | LOW | بطاقة أحمد دومي التعليمية BTEC IT مع تدقيق تقريرك \| أحمد دومي |
 | `/btec-it/glossary` | مصطلحات BTEC IT | INFORMATIONAL | TOFU | MEDIUM | LOW | مصطلحات BTEC IT: قاموس عربي ↔ English \| أحمد دومي |
 | `/btec-it/private-lessons` | دروس خصوصية BTEC IT | COMMERCIAL | BOFU | HIGH | LOW | دروس خصوصية BTEC IT أونلاين ووجاهي مع أحمد دومي \| أحمد دومي |
 | `/btec-it/questions` | أسئلة BTEC IT | INFORMATIONAL | TOFU | MEDIUM | LOW | أسئلة وأجوبة BTEC IT بالعربي: أسئلة الطلبة الشائعة \| أحمد دومي |
@@ -39,10 +39,10 @@ Titles: intent first, then topic, then BTEC context, then the author. Budget ≤
 | `/btec-it` | شرح BTEC IT بالعربي | INFORMATIONAL | TOFU | HIGH | LOW | شرح BTEC IT بالعربي: وحدات ومفاهيم ومصطلحات \| أحمد دومي |
 | `/btec-it/artificial-intelligence` | شرح الذكاء الاصطناعي BTEC | INFORMATIONAL | MOFU | HIGH | LOW | الذكاء الاصطناعي BTEC IT: شرح الوحدة بالعربي \| أحمد دومي |
 | `/btec-it/assessment` | كتابة تقرير BTEC | ASSESSMENT | MOFU | HIGH | LOW | كتابة تقارير BTEC: Pass وMerit وDistinction وأفعال الأمر \| أحمد دومي |
-| `/btec-it/cyber-security` | شرح الأمن السيبراني BTEC | INFORMATIONAL | MOFU | HIGH | LOW | الأمن السيبراني BTEC IT (الوحدة 11): شرح بالعربي \| أحمد دومي |
+| `/btec-it/cyber-security` | شرح الأمن السيبراني BTEC | INFORMATIONAL | MOFU | HIGH | LOW | شرح الأمن السيبراني توجيهي BTEC IT (الوحدة 11) بالعربي \| أحمد دومي |
 | `/btec-it/data-modelling` | شرح نمذجة البيانات BTEC | INFORMATIONAL | MOFU | HIGH | LOW | نمذجة البيانات BTEC IT: شرح الوحدة بالعربي \| أحمد دومي |
 | `/btec-it/introduction-to-applications` | شرح مدخل إلى التطبيقات BTEC | INFORMATIONAL | MOFU | HIGH | LOW | مدخل إلى التطبيقات BTEC IT: شرح الوحدة بالعربي \| أحمد دومي |
-| `/btec-it/it-project-management` | شرح إدارة المشاريع BTEC | INFORMATIONAL | MOFU | HIGH | LOW | إدارة المشاريع BTEC IT: شرح الوحدة بالعربي \| أحمد دومي |
+| `/btec-it/it-project-management` | شرح إدارة المشاريع BTEC | INFORMATIONAL | MOFU | HIGH | LOW | شرح إدارة المشاريع توجيهي BTEC IT بالعربي \| أحمد دومي |
 | `/btec-it/programming` | شرح البرمجة BTEC | INFORMATIONAL | MOFU | HIGH | LOW | البرمجة BTEC IT: شرح الوحدة بالعربي \| أحمد دومي |
 | `/btec-it/website-development` | شرح تطوير المواقع BTEC | INFORMATIONAL | MOFU | HIGH | LOW | تطوير المواقع BTEC IT: شرح الوحدة بالعربي \| أحمد دومي |
 | `/btec-it/artificial-intelligence/ai-bias` | ما هو التحيز في الذكاء الاصطناعي | INFORMATIONAL | TOFU | HIGH | LOW | التحيّز في الذكاء الاصطناعي (AI Bias) – BTEC IT \| أحمد دومي |

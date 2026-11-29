@@ -84,7 +84,7 @@ export default function BtecHub() {
           <Link href="/btec-calculator" className="font-medium text-navy underline decoration-gold underline-offset-4">حاسبة معدل BTEC</Link>. تفضّل الفيديو؟ شاهد{" "}
           <Link href="/videos" className="font-medium text-navy underline decoration-gold underline-offset-4">دروس أحمد دومي على YouTube</Link>. وإن أردت شرحًا مباشرًا مع المدرّس فهناك{" "}
           <Link href="/btec-it/private-lessons" className="font-medium text-navy underline decoration-gold underline-offset-4">دروس خصوصية BTEC IT</Link> أونلاين ووجاهيًا، و
-          <Link href="/btec-it-card" className="font-medium text-navy underline decoration-gold underline-offset-4"> بطاقة أحمد دومي التعليمية</Link> التي تشمل مراجعة التقارير.
+          <Link href="/btec-it-card" className="font-medium text-navy underline decoration-gold underline-offset-4"> بطاقة أحمد دومي التعليمية</Link> التي تشمل تدقيق التقرير الذي يكتبه الطالب بنفسه (ملاحظات فقط، دون كتابة أي جزء منه).
         </p>
       </Section>
 

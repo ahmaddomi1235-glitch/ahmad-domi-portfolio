@@ -160,7 +160,7 @@ export default function EntityHome() {
           <div className="rounded-2xl border border-line bg-white p-5 md:col-span-2">
             <dt className="font-semibold">ما هي بطاقة BTEC IT؟</dt>
             <dd className="mt-2 leading-8 text-ink/85">
-              بطاقة أحمد دومي التعليمية لـ BTEC IT مادة مدفوعة فيها شروحات مصوّرة بالعربي ومواد دعم، و<strong>مراجعة تقارير الطلاب مشمولة معها</strong>. ويمكنك مشاهدة أول فيديو منها مجانًا قبل الطلب.{" "}
+              بطاقة أحمد دومي التعليمية لـ BTEC IT مادة مدفوعة فيها شروحات مصوّرة بالعربي ومواد دعم، و<strong>يشمل معها تدقيق التقرير الذي يكتبه الطالب بنفسه</strong>: أحمد يعطي ملاحظات ولا يكتب أي جزء من التقرير. ويمكنك مشاهدة أول فيديو منها مجانًا قبل الطلب.{" "}
               <Link href="/btec-it-card" className="font-medium text-navy underline decoration-gold underline-offset-4" data-track="card_click" data-track-id="home-faq">
                 ما تغطيه البطاقة وكيف تطلبها
               </Link>
@@ -212,7 +212,7 @@ export default function EntityHome() {
           <CardLink href="/btec-calculator" title="حاسبة معدل BTEC" titleEn="BTEC Grade Calculator — Jordan Tawjihi" meta="أداة مجانية">
             تحسب معدل التخصص والمعدل الكامل من نتائج U/P/M/D والساعات المعتمدة.
           </CardLink>
-          <CardLink href="/btec-it-card" title="بطاقة أحمد دومي التعليمية" titleEn="BTEC IT Card" meta="مراجعة التقارير مشمولة — أول فيديو مجاني">
+          <CardLink href="/btec-it-card" title="بطاقة أحمد دومي التعليمية" titleEn="BTEC IT Card" meta="تدقيق تقريرك مشمول (أنت تكتبه) — أول فيديو مجاني">
             شروحات مصوّرة ومواد دعم لوحدات الأمن السيبراني والذكاء الاصطناعي ونمذجة البيانات، مع أول فيديو مجاني.
           </CardLink>
           <CardLink

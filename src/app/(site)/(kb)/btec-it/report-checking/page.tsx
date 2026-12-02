@@ -80,12 +80,10 @@ export default function ReportCheckingPage() {
         </p>
       </Section>
 
-      <Section title="ما الذي لا يفعله أحمد" id="limits" className="pt-0">
+      <Section title="للتوضيح" id="limits" className="pt-0">
         <ul className="list-disc space-y-2 ps-6 leading-8">
-          <li>لا يكتب التقرير ولا أي جزء منه، ولا يحل المهمة عن الطالب.</li>
-          <li>لا يضمن علامة معيّنة: العلامة يضعها معلم الطالب في المدرسة، ثم المدقق الداخلي.</li>
-          <li>ليس مقيّمًا (Assessor) ولا مدققًا داخليًا (IV) في مدرسة الطالب، وملاحظاته تعليمية فقط.</li>
-          <li>الخدمة ليست معتمدة من Pearson ولا مرتبطة بها رسميًا.</li>
+          <li>أحمد لا يكتب التقارير، والطالب يكتب تقريره بنفسه.</li>
+          <li>أحمد لا يتبع حاليًا لأي مدرسة.</li>
         </ul>
       </Section>
 

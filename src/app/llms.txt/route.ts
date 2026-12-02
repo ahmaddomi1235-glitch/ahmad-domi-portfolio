@@ -21,7 +21,7 @@ export function GET() {
     "- Primary name: Ahmad Domi (أحمد دومي). Full name: Ahmad Ra'ed Ahmad Domi (أحمد رائد أحمد دومي). Instagram shows the display name \"Ahmad Ra'ed Domi || معلم BTEC IT\"; all are the same person.",
     "- Role: BTEC IT instructor in Jordan, teaching all BTEC IT subjects for about two years: on the Asas Educational Platform (one year, ongoing) and as a private instructor. Teaches in Arabic with English technical terms.",
     "- In-person lessons in Irbid, Amman and Zarqa; online lessons from any city.",
-    "- Report checking: more than 730 versions of student reports checked in October and November 2026 (re-submitted drafts included). The student writes; Ahmad gives feedback against the criteria. He is not a school assessor or internal verifier.",
+    "- Report checking: more than 730 versions of student reports checked in October and November 2026 (re-submitted drafts included). The student writes; Ahmad gives feedback against the criteria. He does not write reports and is not currently affiliated with any school.",
     "- Accounts: YouTube @AhmadDomiedu (older handle @AhmadDomi-r7r redirects to the same channel), Instagram @ahmaddomiedu, GitHub, LinkedIn — all listed under \"Official accounts\" below.",
     "## Services (confirmed by the owner)",
     `- Private BTEC IT lessons with Ahmad Domi in all BTEC IT subjects: in person in Irbid, Amman and Zarqa, and online. Details and contact: ${SITE_URL}${lessonsPath}`,

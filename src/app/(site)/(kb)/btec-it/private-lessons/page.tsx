@@ -90,11 +90,9 @@ export default function PrivateLessonsPage() {
         </div>
       </Section>
 
-      <Section title="حدود الدروس" id="limits" className="pt-0">
+      <Section title="للتوضيح" id="limits" className="pt-0">
         <ul className="list-disc space-y-2 ps-6 leading-8">
-          <li>الدروس شرح وإرشاد تعليمي؛ أحمد لا يكتب التقارير ولا أي جزء من الأعمال المقيَّمة عن الطالب، بل يدقّق ما يكتبه الطالب ويعطيه ملاحظات.</li>
-          <li>لا تضمن الدروس علامة معيّنة (Pass أو Merit أو Distinction).</li>
-          <li>الدروس ليست معتمدة من Pearson ولا مرتبطة بها رسميًا.</li>
+          <li>أحمد لا يكتب التقارير، بل يدقّق ما يكتبه الطالب ويعطيه ملاحظات.</li>
         </ul>
       </Section>
 

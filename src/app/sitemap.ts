@@ -18,7 +18,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const entries: MetadataRoute.Sitemap = [
     { url: url("/"), lastModified: at(commercialUpdate) },
-    { url: url("/about"), lastModified: at(latest), alternates: { languages: { ar: url("/about"), en: url("/en") } } },
+    { url: url("/about"), lastModified: at("2026-12-02"), alternates: { languages: { ar: url("/about"), en: url("/en") } } },
     { url: url("/en"), lastModified: at(latest), alternates: { languages: { ar: url("/about"), en: url("/en") } } },
     { url: url("/btec-it"), lastModified: at(commercialUpdate) },
     ...getUnits().map((u) => ({ url: url(urlFor(u)), lastModified: at(u.lastReviewed) })),
@@ -26,8 +26,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: url("/btec-it/questions"), lastModified: at(latest) },
     { url: url("/btec-it/glossary"), lastModified: at(latest) },
     { url: url("/btec-calculator"), lastModified: at(latest) },
-    { url: url("/btec-it-card"), lastModified: at(commercialUpdate) },
-    { url: url("/btec-it/private-lessons"), lastModified: at(commercialUpdate) },
+    { url: url("/btec-it-card"), lastModified: at("2026-12-02") },
+    { url: url("/btec-it/private-lessons"), lastModified: at("2026-12-02") },
+    { url: url("/btec-it/report-checking"), lastModified: at("2026-12-02") },
     { url: url("/videos"), lastModified: at(latest) },
     { url: url("/resources"), lastModified: at(latest) },
     { url: url("/workshops"), lastModified: at("2026-11-15") },

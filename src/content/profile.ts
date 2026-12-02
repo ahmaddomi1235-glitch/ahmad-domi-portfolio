@@ -49,7 +49,7 @@ export const profile = {
       id: "asas",
       org: { ar: "منصة أساس التعليمية", en: "Asas Educational Platform" },
       role: { ar: "مدرب BTEC IT", en: "BTEC IT Instructor" },
-      duration: { ar: "8 أشهر", en: "8 months" },
+      duration: { ar: "سنة (مستمر)", en: "1 year (ongoing)" },
       points: {
         ar: [
           "تدريس مواد BTEC IT.",

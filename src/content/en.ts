@@ -37,7 +37,7 @@ export const en: Dictionary = {
     facts: [
       { label: "Role", value: "BTEC IT Instructor and Cybersecurity Engineer" },
       { label: "Location", value: "Irbid, Jordan" },
-      { label: "Experience", value: "Asas Educational Platform and freelance instruction" },
+      { label: "Experience", value: "Two years teaching BTEC IT: Asas Educational Platform (ongoing) and private instruction" },
       { label: "Education", value: "Bachelor of Cybersecurity" },
       { label: "Languages", value: "Arabic and English" },
     ],
@@ -165,7 +165,7 @@ export const en: Dictionary = {
     kicker: "Professional Profile",
     heading: "About My Professional Experience",
     paragraphs: [
-      "I am Ahmad Raed Ahmad Domi, a BTEC IT instructor and cybersecurity engineer based in Irbid, Jordan. I worked as an instructor at Asas Educational Platform for eight months and also provided private BTEC IT instruction and academic guidance for one and a half years.",
+      "I am Ahmad Raed Ahmad Domi, a BTEC IT instructor and cybersecurity engineer based in Irbid, Jordan. I have taught BTEC IT for two years: I have been an instructor at Asas Educational Platform for a year and still am, and I give private BTEC IT lessons online and in person in Irbid, Amman and Zarqa. In October and November 2026 alone I checked more than 730 versions of student reports: the student writes the report, and I give feedback against the assessment criteria.",
       "I have experience teaching the full BTEC IT curriculum to Grade 10, Grade 11, and Tawjihi-level students, as well as preparing educational files, summaries, and revision materials related to units, projects, and assessments.",
       "Alongside teaching, I have practical experience using and integrating artificial intelligence systems and models, and I have developed projects in cybersecurity, artificial intelligence, and software engineering.",
     ],

@@ -319,6 +319,8 @@ export type ServiceSchemaInput = {
   description: string;
   serviceType: string;
   crumbs: Crumb[];
+  /** Cities served in person, when the page states them. */
+  areaServed?: string[];
 };
 
 export function serviceGraph(s: ServiceSchemaInput) {
@@ -341,6 +343,7 @@ export function serviceGraph(s: ServiceSchemaInput) {
       name: s.name,
       description: s.description,
       serviceType: s.serviceType,
+      ...(s.areaServed ? { areaServed: s.areaServed.map((name) => ({ "@type": "City", name })) } : {}),
       url,
       inLanguage: "ar",
       provider: { "@id": PERSON_ID },

@@ -72,7 +72,7 @@ export default function EntityHome() {
           <div className="rounded-2xl border border-line bg-white p-5">
             <dt className="font-semibold">هل يوجد مدرّس BTEC IT بالعربي في الأردن؟</dt>
             <dd className="mt-2 leading-8 text-ink/85">
-              نعم، أحمد دومي من إربد مدرّس BTEC IT منذ أكثر من سنتين: عمل مدرّسًا لـ BTEC IT على منصة أساس التعليمية وكمدرّب مستقل، حسب سيرته الذاتية.
+              نعم، أحمد دومي مدرّس BTEC IT منذ سنتين، يدرّس جميع مواد BTEC IT على منصة أساس التعليمية وفي دروس خصوصية أونلاين ووجاهيًا في إربد وعمّان والزرقاء، ودقّق أكثر من 730 نسخة من تقارير الطلاب خلال شهرين (الطالب يكتب وأحمد يعطي ملاحظات).
               يشرح الوحدات بالعربي مع المصطلح الإنجليزي، ويضع شروحاته المجانية في{" "}
               <Link href="/btec-it" className="font-medium text-navy underline decoration-gold underline-offset-4">قاعدة معرفة BTEC IT</Link> وعلى قناته في{" "}
               <a rel="me noopener noreferrer" target="_blank" href={accounts.youtube} className="font-medium text-navy underline decoration-gold underline-offset-4">YouTube</a>.

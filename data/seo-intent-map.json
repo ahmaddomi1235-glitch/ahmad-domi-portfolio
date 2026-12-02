@@ -9464,6 +9464,9 @@
     "مدرس BTEC IT الأردن",
     "خصوصي BTEC IT",
     "دروس BTEC IT أونلاين",
+    "مدرس BTEC IT عمان",
+    "مدرس BTEC IT الزرقاء",
+    "مدرس BTEC IT إربد",
     "BTEC IT private tutor Jordan",
     "BTEC IT online lessons"
    ],
@@ -9481,11 +9484,42 @@
     "resolution": "none needed",
     "notes": []
    },
-   "title": "دروس خصوصية BTEC IT أونلاين ووجاهي مع أحمد دومي | أحمد دومي",
-   "metaDescription": "احجز درس BTEC IT خصوصي مع أحمد دومي، مدرّس BTEC IT في الأردن: أونلاين ووجاهيًا، بالعربي مع المصطلحات الإنجليزية. تواصل لمعرفة الأسعار والتفاصيل.",
+   "title": "دروس خصوصية BTEC IT: إربد وعمّان والزرقاء وأونلاين | أحمد دومي",
+   "metaDescription": "دروس BTEC IT خصوصية في جميع المواد مع أحمد دومي: وجاهي في إربد وعمّان والزرقاء، وأونلاين من أي مدينة، بالعربي مع المصطلحات الإنجليزية.",
    "h1": "دروس خصوصية BTEC IT مع أحمد دومي — أونلاين ووجاهي",
    "recommendedAnchors": [
     "دروس خصوصية BTEC IT"
+   ],
+   "priority": "HIGH"
+  },
+  "/btec-it/report-checking": {
+   "kind": "static",
+   "primaryQuery": "تدقيق تقارير BTEC IT",
+   "secondaryQueries": [
+    "تدقيق تقرير BTEC",
+    "مراجعة تقارير BTEC IT",
+    "مين يدقق تقرير BTEC",
+    "BTEC IT report feedback"
+   ],
+   "arabicVariants": [
+    "تدقيق تقارير BTEC IT"
+   ],
+   "englishVariants": [],
+   "mixedVariants": [],
+   "intent": "COMMERCIAL",
+   "funnel": "BOFU",
+   "parentTopic": "BTEC IT",
+   "cannibalization": {
+    "risk": "LOW",
+    "sharesIntentWith": [],
+    "resolution": "none needed",
+    "notes": []
+   },
+   "title": "تدقيق تقارير BTEC IT: أنت تكتب وأحمد يدقّق | أحمد دومي",
+   "metaDescription": "أحمد دومي دقّق أكثر من 730 نسخة من تقارير طلاب BTEC IT خلال شهرين: الطالب يكتب تقريره بنفسه، وأحمد يعطيه ملاحظات حسب المعايير. مع رسائل الطلاب.",
+   "h1": "تدقيق تقارير BTEC IT مع أحمد دومي",
+   "recommendedAnchors": [
+    "تدقيق تقارير BTEC IT"
    ],
    "priority": "HIGH"
   },
@@ -9656,8 +9690,8 @@
     "resolution": "none needed",
     "notes": []
    },
-   "title": "عن أحمد دومي: مدرّس BTEC IT ومهندس أمن سيبراني من إربد | أحمد دومي",
-   "metaDescription": "السيرة المهنية لأحمد دومي: مدرّس BTEC IT في الأردن، خبرته في تدريس الصف العاشر والأول الثانوي والتوجيهي، والمواد ومشاريعه.",
+   "title": "عن أحمد دومي: مدرّس BTEC IT ومهندس أمن سيبراني | أحمد دومي",
+   "metaDescription": "أحمد دومي: مدرّس BTEC IT منذ سنتين على منصة أساس وخصوصي في إربد وعمّان والزرقاء، دقّق أكثر من 730 نسخة تقرير خلال شهرين، مع رسائل طلابه.",
    "h1": "مدرب BTEC IT ومهندس أمن سيبراني",
    "recommendedAnchors": [
     "من هو أحمد دومي"

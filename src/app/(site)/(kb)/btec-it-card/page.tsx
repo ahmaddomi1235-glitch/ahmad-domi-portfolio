@@ -3,6 +3,8 @@ import { JsonLd } from "@/components/seo/JsonLd";
 import { AuthorCard } from "@/components/kb/AuthorCard";
 import { ContactCta } from "@/components/kb/ContactCta";
 import { PageHeader, Section } from "@/components/kb/Layout";
+import { TestimonialQuotes } from "@/components/kb/Testimonials";
+import { testimonialsByKind } from "@/content/testimonials";
 import { cardGraph } from "@/lib/seo/jsonld";
 import { seoMeta } from "@/lib/seo/intent";
 import { getProduct, getUnit, getUnitById } from "@/lib/kb/queries";
@@ -138,7 +140,13 @@ export default function CardPage() {
             التدقيق ملاحظات وإرشاد تعليمي فقط: لا يضمن علامة معيّنة (Pass أو Merit أو Distinction)، وليس خدمة معتمدة من Pearson. لتتعلّم كيف تكتب تقريرك بنفسك اقرأ{" "}
             <Link href="/btec-it/assessment">دليل كتابة تقارير BTEC</Link>.
           </p>
+          <p>
+            خلال تشرين الأول وتشرين الثاني 2026 دقّق أحمد أكثر من 730 نسخة من تقارير الطلاب (شاملةً النسخ المعدّلة). التفاصيل ورسائل الطلاب في صفحة{" "}
+            <Link href="/btec-it/report-checking">تدقيق تقارير BTEC IT</Link>.
+          </p>
         </div>
+        <h3 className="mb-4 mt-8 text-lg font-semibold">ماذا قال طلاب البطاقة؟</h3>
+        <TestimonialQuotes items={testimonialsByKind("card")} />
       </Section>
 
       <Section title="كيف تحصل عليها؟" id="how" className="pt-0">

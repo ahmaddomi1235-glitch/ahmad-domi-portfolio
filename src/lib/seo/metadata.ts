@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { SITE_URL, brand, defaultDescription, officialPortrait } from "@/config/site";
 
 /** Identity and service pages that carry the official portrait as their social/preview image. Educational pages keep no preview image. */
-const PORTRAIT_PATHS = new Set(["/", "/about", "/en", "/btec-it", "/btec-it/private-lessons", "/btec-it-card"]);
+const PORTRAIT_PATHS = new Set(["/", "/about", "/en", "/btec-it", "/btec-it/private-lessons", "/btec-it/report-checking", "/btec-it-card"]);
 
 type PageMeta = {
   /** Page title *without* the site suffix (the root layout template adds " | أحمد دومي — BTEC IT"). */

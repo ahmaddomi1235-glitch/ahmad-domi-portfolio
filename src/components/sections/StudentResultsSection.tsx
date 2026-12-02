@@ -9,6 +9,8 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Reveal } from "@/components/ui/Reveal";
 import { StudentResultCard } from "@/components/results/StudentResultCard";
 import { StudentResultLightbox } from "@/components/results/StudentResultLightbox";
+import { TestimonialQuotes } from "@/components/kb/Testimonials";
+import { testimonials } from "@/content/testimonials";
 
 export function StudentResultsSection({ locale, dict }: { locale: Locale; dict: Dictionary }) {
   const [openIndex, setOpenIndex] = useState<number | null>(null);
@@ -53,6 +55,22 @@ export function StudentResultsSection({ locale, dict }: { locale: Locale; dict: 
                   </Reveal>
                 );
               })}
+            </div>
+          </div>
+        )}
+
+        {locale === "ar" && (
+          <div className="mt-12">
+            <h3 className="text-sm font-semibold uppercase tracking-wide text-gold">رسائل الطلاب في الفصل الأول 2026/2027 (نصًا)</h3>
+            <p className="mt-3 max-w-3xl leading-8 text-ink/80">
+              منقولة من محادثات WhatsApp وInstagram بكلمات الطلاب بعد حذف الأسماء وأرقام الهواتف. كل الرسائل والنتائج، بما فيها Merit، في صفحة{" "}
+              <a href="/btec-it/report-checking" className="font-medium text-navy underline decoration-gold underline-offset-4">
+                تدقيق تقارير BTEC IT
+              </a>
+              .
+            </p>
+            <div className="mt-5">
+              <TestimonialQuotes items={testimonials.filter((t) => t.kind !== "result")} />
             </div>
           </div>
         )}

@@ -89,6 +89,7 @@ export const mainNav = [
   { href: "/videos", label: "الفيديوهات" },
   { href: "/btec-calculator", label: "حاسبة المعدل" },
   { href: "/btec-it/private-lessons", label: "دروس خصوصية" },
+  { href: "/btec-it/report-checking", label: "تدقيق التقارير" },
   { href: "/btec-it-card", label: "بطاقة BTEC IT" },
   { href: "/about", label: "عن أحمد" },
 ] as const;

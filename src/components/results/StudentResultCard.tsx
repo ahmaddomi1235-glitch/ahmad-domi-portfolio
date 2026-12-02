@@ -14,6 +14,7 @@ export function StudentResultCard({
   onOpen: () => void;
 }) {
   return (
+    <figure className="flex h-full flex-col gap-3">
     <button
       type="button"
       onClick={onOpen}
@@ -32,5 +33,11 @@ export function StudentResultCard({
         <p className="text-xs font-medium text-ivory">{result.caption[locale]}</p>
       </div>
     </button>
+      {locale === "ar" && result.quote && (
+        <blockquote className="rounded-xl border border-line bg-white p-4 text-sm leading-7 text-ink/85">
+          <p>«{result.quote}»</p>
+        </blockquote>
+      )}
+    </figure>
   );
 }

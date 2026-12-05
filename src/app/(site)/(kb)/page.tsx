@@ -67,6 +67,27 @@ export default function EntityHome() {
         </div>
       </section>
 
+      <section id="naqeshni" aria-labelledby="naqeshni-title" className="bg-[#15803d] text-white">
+        <div className="mx-auto flex w-full max-w-6xl flex-col gap-5 px-5 py-10 sm:px-8 md:flex-row md:items-center md:justify-between">
+          <div className="max-w-2xl">
+            <h2 id="naqeshni-title" className="text-2xl font-bold sm:text-3xl">
+              ناقشني: منصة للمناقشة
+            </h2>
+            <p className="mt-3 text-lg leading-9">
+              ارفع تقرير BTEC تبعك (Word)، والأستاذ بيسألك عنه بصوته وإنت بتجاوب بصوتك. بالآخر بيطلعلك تقرير: وين جوابك واضح، وشو لازم تزيد.
+              من غير تسجيل دخول. عدد المناقشات اليومي محدود.
+            </p>
+          </div>
+          <a
+            href="https://naqeshni.ahmaddomiedu.com"
+            className="inline-flex min-h-[48px] shrink-0 items-center justify-center gap-2 rounded-full bg-white px-7 py-3 font-semibold text-[#0A1410] hover:bg-white/90"
+          >
+            جرّب ناقشني
+            <ArrowLeft size={18} aria-hidden="true" />
+          </a>
+        </div>
+      </section>
+
       <Section title="أسئلة يجيب عنها هذا الموقع" id="faq">
         <dl className="grid gap-5 md:grid-cols-2">
           <div className="rounded-2xl border border-line bg-white p-5">
@@ -85,7 +106,7 @@ export default function EntityHome() {
               <Link href="/btec-it" className="font-medium text-navy underline decoration-gold underline-offset-4">الوحدات</Link>)، مع{" "}
               <Link href="/videos" className="font-medium text-navy underline decoration-gold underline-offset-4">فيديوهات</Link>،{" "}
               <Link href="/btec-it/glossary" className="font-medium text-navy underline decoration-gold underline-offset-4">مصطلحات عربي — English</Link>، و
-              <Link href="/btec-it/assessment" className="font-medium text-navy underline decoration-gold underline-offset-4"> دليل التقييم وكتابة التقارير (Pass / Merit / Distinction)</Link>.
+              <Link href="/btec-it/assessment" className="font-medium text-navy underline decoration-gold underline-offset-4"> دليل فهم التقييم (Pass / Merit / Distinction)</Link>.
             </dd>
           </div>
           <div className="rounded-2xl border border-line bg-white p-5">

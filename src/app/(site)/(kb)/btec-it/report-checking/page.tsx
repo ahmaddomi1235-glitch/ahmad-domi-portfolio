@@ -117,7 +117,7 @@ export default function ReportCheckingPage() {
           </Link>{" "}
           (أونلاين، أو وجاهيًا في إربد وعمّان والزرقاء). وإن أردت أن تفهم معايير التقييم قبل أن تكتب فاقرأ{" "}
           <Link href="/btec-it/assessment" className={link}>
-            دليل كتابة تقارير BTEC
+            دليل فهم التقييم في BTEC
           </Link>
           .
         </p>

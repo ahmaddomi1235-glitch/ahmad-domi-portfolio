@@ -163,7 +163,7 @@ export default async function UnitPage({ params }: Props) {
             ))}
             <li>
               <Link href="/btec-it/assessment" className="font-medium text-navy underline decoration-gold underline-offset-4">
-                دليل كتابة التقارير والتقييم في BTEC
+                دليل فهم التقييم في BTEC
               </Link>
             </li>
           </ul>
@@ -289,9 +289,9 @@ export default async function UnitPage({ params }: Props) {
             <Link href="/about" className="font-medium text-navy underline decoration-navy underline-offset-4">
               عن {brand.nameAr}
             </Link>
-            ، ولمنهجية كتابة التقارير اقرأ{" "}
+            ، ولفهم طريقة التقييم اقرأ{" "}
             <Link href="/btec-it/assessment" className="font-medium text-navy underline decoration-navy underline-offset-4">
-              كتابة التقارير والتقييم في BTEC
+              فهم التقييم في BTEC
             </Link>
             .
           </p>

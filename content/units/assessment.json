@@ -1,10 +1,10 @@
 {
   "id": "assessment",
   "type": "Unit",
-  "title_ar": "كتابة التقارير والتقييم في BTEC",
-  "title_en": "BTEC Report Writing and Assessment",
+  "title_ar": "فهم التقييم في BTEC",
+  "title_en": "Understanding BTEC Assessment",
   "slug": "assessment",
-  "summary": "مبادئ عامة في كتابة تقارير BTEC IT بالعربي: فهم السيناريو، التخطيط قبل الكتابة، المقدمة، الربط بين الفقرات، تجنّب التكرار، والخاتمة.",
+  "summary": "كيف يُقيَّم الطالب في BTEC IT: مستويات Pass وMerit وDistinction وأفعال الأمر، ومبادئ عامة تساعد الطالب على إنجاز عمله بنفسه.",
   "unit": null,
   "learningAim": null,
   "criterion": null,

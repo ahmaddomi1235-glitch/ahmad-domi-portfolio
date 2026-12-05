@@ -1706,7 +1706,7 @@
    ],
    "intent": "ASSESSMENT",
    "funnel": "MOFU",
-   "parentTopic": "كتابة التقارير والتقييم في BTEC",
+   "parentTopic": "فهم التقييم في BTEC",
    "cannibalization": {
     "risk": "MEDIUM",
     "sharesIntentWith": [
@@ -1758,7 +1758,7 @@
    ],
    "intent": "ASSESSMENT",
    "funnel": "MOFU",
-   "parentTopic": "كتابة التقارير والتقييم في BTEC",
+   "parentTopic": "فهم التقييم في BTEC",
    "cannibalization": {
     "risk": "MEDIUM",
     "sharesIntentWith": [
@@ -1809,7 +1809,7 @@
    ],
    "intent": "ASSESSMENT",
    "funnel": "MOFU",
-   "parentTopic": "كتابة التقارير والتقييم في BTEC",
+   "parentTopic": "فهم التقييم في BTEC",
    "cannibalization": {
     "risk": "MEDIUM",
     "sharesIntentWith": [
@@ -1860,7 +1860,7 @@
    ],
    "intent": "ASSESSMENT",
    "funnel": "MOFU",
-   "parentTopic": "كتابة التقارير والتقييم في BTEC",
+   "parentTopic": "فهم التقييم في BTEC",
    "cannibalization": {
     "risk": "MEDIUM",
     "sharesIntentWith": [
@@ -1912,7 +1912,7 @@
    ],
    "intent": "ASSESSMENT",
    "funnel": "MOFU",
-   "parentTopic": "كتابة التقارير والتقييم في BTEC",
+   "parentTopic": "فهم التقييم في BTEC",
    "cannibalization": {
     "risk": "LOW",
     "sharesIntentWith": [],
@@ -1957,7 +1957,7 @@
    ],
    "intent": "ASSESSMENT",
    "funnel": "MOFU",
-   "parentTopic": "كتابة التقارير والتقييم في BTEC",
+   "parentTopic": "فهم التقييم في BTEC",
    "cannibalization": {
     "risk": "MEDIUM",
     "sharesIntentWith": [
@@ -2009,7 +2009,7 @@
    ],
    "intent": "ASSESSMENT",
    "funnel": "MOFU",
-   "parentTopic": "كتابة التقارير والتقييم في BTEC",
+   "parentTopic": "فهم التقييم في BTEC",
    "cannibalization": {
     "risk": "LOW",
     "sharesIntentWith": [],
@@ -2054,7 +2054,7 @@
    ],
    "intent": "ASSESSMENT",
    "funnel": "MOFU",
-   "parentTopic": "كتابة التقارير والتقييم في BTEC",
+   "parentTopic": "فهم التقييم في BTEC",
    "cannibalization": {
     "risk": "LOW",
     "sharesIntentWith": [],
@@ -2097,7 +2097,7 @@
    ],
    "intent": "ASSESSMENT",
    "funnel": "MOFU",
-   "parentTopic": "كتابة التقارير والتقييم في BTEC",
+   "parentTopic": "فهم التقييم في BTEC",
    "cannibalization": {
     "risk": "LOW",
     "sharesIntentWith": [],
@@ -2143,7 +2143,7 @@
    ],
    "intent": "ASSESSMENT",
    "funnel": "MOFU",
-   "parentTopic": "كتابة التقارير والتقييم في BTEC",
+   "parentTopic": "فهم التقييم في BTEC",
    "cannibalization": {
     "risk": "LOW",
     "sharesIntentWith": [],
@@ -2188,7 +2188,7 @@
    ],
    "intent": "ASSESSMENT",
    "funnel": "MOFU",
-   "parentTopic": "كتابة التقارير والتقييم في BTEC",
+   "parentTopic": "فهم التقييم في BTEC",
    "cannibalization": {
     "risk": "LOW",
     "sharesIntentWith": [],
@@ -9365,17 +9365,17 @@
    "slug": "assessment",
    "primaryQuery": "كتابة تقرير BTEC",
    "secondaryQueries": [
-    "BTEC report writing",
+    "BTEC assessment levels",
     "شرح Pass Merit Distinction"
    ],
    "arabicVariants": [
     "كتابة تقرير BTEC"
    ],
    "englishVariants": [
-    "BTEC Report Writing and Assessment BTEC"
+    "Understanding BTEC Assessment BTEC"
    ],
    "mixedVariants": [
-    "كتابة التقارير والتقييم في BTEC BTEC Report Writing and Assessment"
+    "فهم التقييم في BTEC Understanding BTEC Assessment"
    ],
    "intent": "ASSESSMENT",
    "funnel": "MOFU",
@@ -9386,11 +9386,11 @@
     "resolution": "hub owns the unit name; concept pages own specific topics",
     "notes": []
    },
-   "title": "كتابة تقارير BTEC: Pass وMerit وDistinction وأفعال الأمر | أحمد دومي",
+   "title": "فهم تقييم BTEC: Pass وMerit وDistinction وأفعال الأمر | أحمد دومي",
    "metaDescription": "كيف تكتب تقرير BTEC: معنى Pass وMerit وDistinction، أفعال الأمر Explain وAnalyse وEvaluate، المقدمة والخاتمة والربط بين الفقرات. شرح بالعربي.",
-   "h1": "كتابة التقارير والتقييم في BTEC",
+   "h1": "فهم التقييم في BTEC",
    "recommendedAnchors": [
-    "كتابة التقارير والتقييم في BTEC",
+    "فهم التقييم في BTEC",
     "كتابة تقرير BTEC"
    ],
    "priority": "HIGH"

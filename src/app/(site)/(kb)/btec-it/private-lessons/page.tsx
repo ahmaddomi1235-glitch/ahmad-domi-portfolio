@@ -106,7 +106,7 @@ export default function PrivateLessonsPage() {
           <Link href="/videos" className="font-medium text-navy underline decoration-gold underline-offset-4">
             فيديوهاته المجانية
           </Link>{" "}
-          أو اقرأ <Link href="/btec-it/assessment" className="font-medium text-navy underline decoration-gold underline-offset-4">دليل التقييم وكتابة التقارير</Link>.
+          أو اقرأ <Link href="/btec-it/assessment" className="font-medium text-navy underline decoration-gold underline-offset-4">دليل فهم التقييم</Link>.
         </p>
       </Section>
 

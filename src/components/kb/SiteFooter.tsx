@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { accounts, brand } from "@/config/site";
+import { accounts, brand, naqeshniUrl } from "@/config/site";
 import { getUnits } from "@/lib/kb/queries";
 
 export function SiteFooter() {
@@ -34,6 +34,7 @@ export function SiteFooter() {
         <nav aria-label="موارد">
           <p className="mb-3 text-sm font-semibold text-gold">موارد</p>
           <ul className="space-y-2 text-sm">
+            <li><a href={naqeshniUrl} className="font-semibold text-ivory hover:text-gold">ناقشني — منصة للمناقشة</a></li>
             <li><Link href="/btec-it/questions" className="text-ivory/80 hover:text-gold">أسئلة وأجوبة</Link></li>
             <li><Link href="/btec-it/glossary" className="text-ivory/80 hover:text-gold">مصطلحات عربي — English</Link></li>
             <li><Link href="/videos" className="text-ivory/80 hover:text-gold">الفيديوهات</Link></li>

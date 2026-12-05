@@ -6,6 +6,7 @@ import { Container } from "@/components/ui/Container";
 import { LanguageSwitch } from "./LanguageSwitch";
 import { SocialGlyph, type SocialPlatform } from "@/components/ui/SocialGlyph";
 import { formatTemplate } from "@/lib/utils";
+import { naqeshniUrl } from "@/config/site";
 
 export function Footer({ locale, dict, switchHref }: { locale: Locale; dict: Dictionary; switchHref: string }) {
   const year = new Date().getFullYear();
@@ -26,6 +27,9 @@ export function Footer({ locale, dict, switchHref }: { locale: Locale; dict: Dic
             <p className="text-lg font-semibold">{profile.name[locale]}</p>
             <p className="mt-1 text-sm text-ivory/70">{dict.hero.title}</p>
             <p className="mt-1 text-sm text-ivory/70">{profile.location[locale]}</p>
+            <a href={naqeshniUrl} className="mt-3 inline-flex min-h-11 items-center text-sm font-semibold text-ivory underline decoration-gold underline-offset-4 hover:text-gold">
+              {locale === "ar" ? "ناقشني — منصة للمناقشة" : "Naqeshni — oral discussion practice (Arabic)"}
+            </a>
           </div>
 
           <div className="flex flex-col gap-4">

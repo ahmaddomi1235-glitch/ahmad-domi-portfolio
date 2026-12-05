@@ -98,3 +98,6 @@ export function absoluteUrl(path: string): string {
   if (path.startsWith("http")) return path;
   return `${SITE_URL}${path}`;
 }
+
+/** Naqeshni: the oral-discussion practice platform, linked from every page header and footer. */
+export const naqeshniUrl = "https://naqeshni.ahmaddomiedu.com";

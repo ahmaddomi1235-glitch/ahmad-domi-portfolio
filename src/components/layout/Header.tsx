@@ -10,6 +10,7 @@ import { Container } from "@/components/ui/Container";
 import { Button } from "@/components/ui/Button";
 import { LanguageSwitch } from "./LanguageSwitch";
 import { cn } from "@/lib/utils";
+import { naqeshniUrl } from "@/config/site";
 
 /** `anchor` marks an in-page section (scroll-spy); items without one are plain links to other pages. */
 type NavItem = { href: string; anchor?: string; label: string };
@@ -105,26 +106,33 @@ export function Header({
           <span className="hidden sm:inline text-sm font-semibold">{profile.shortName[locale]}</span>
         </Link>
 
-        <nav className="hidden lg:flex items-center gap-1" aria-label={dict.nav.home}>
+        <nav className="hidden xl:flex items-center" aria-label={dict.nav.home}>
           {navItems.map((item) => (
             <Link
               key={item.href}
               href={item.href}
               className={cn(
-                "relative rounded-full px-4 py-2 text-sm font-medium text-ink/80 transition-colors hover:text-ink",
+                "relative rounded-full px-2 py-2 text-sm font-medium text-ink/80 transition-colors hover:text-ink",
                 item.anchor && activeSection === item.anchor && "text-ink",
               )}
               aria-current={item.anchor && activeSection === item.anchor ? "true" : undefined}
             >
               {item.label}
               {item.anchor && activeSection === item.anchor && (
-                <span className="absolute inset-x-3 -bottom-0.5 h-0.5 rounded-full bg-gold" aria-hidden="true" />
+                <span className="absolute inset-x-2 -bottom-0.5 h-0.5 rounded-full bg-gold" aria-hidden="true" />
               )}
             </Link>
           ))}
         </nav>
 
-        <div className="hidden lg:flex items-center gap-3">
+        <a
+          href={naqeshniUrl}
+          className="ms-auto me-2 inline-flex min-h-11 shrink-0 items-center rounded-full bg-[#15803d] px-4 text-sm font-semibold text-white hover:bg-[#166534]"
+        >
+          {locale === "ar" ? "ناقشني" : "Naqeshni"}
+        </a>
+
+        <div className="hidden xl:flex items-center gap-2">
           <LanguageSwitch locale={locale} switchHref={switchHref} label={dict.nav.langSwitch} />
           {profile.cvUrl && (
             <Button href={profile.cvUrl} download={profile.cvFileName} variant="secondary" className="text-xs px-4 py-2">
@@ -136,7 +144,7 @@ export function Header({
         <button
           ref={menuButtonRef}
           type="button"
-          className="lg:hidden flex h-11 w-11 items-center justify-center rounded-full border border-line text-ink"
+          className="xl:hidden flex h-11 w-11 items-center justify-center rounded-full border border-line text-ink"
           aria-label={menuOpen ? dict.nav.menuClose : dict.nav.menuOpen}
           aria-expanded={menuOpen}
           aria-controls="mobile-menu"
@@ -149,7 +157,7 @@ export function Header({
       {menuOpen && (
         <div
           id="mobile-menu"
-          className="lg:hidden absolute inset-x-0 top-full bg-ivory border-b border-line shadow-lg"
+          className="xl:hidden absolute inset-x-0 top-full bg-ivory border-b border-line shadow-lg"
         >
           <Container className="flex flex-col gap-1 py-6">
             {navItems.map((item) => (

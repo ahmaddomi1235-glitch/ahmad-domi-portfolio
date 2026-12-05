@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Menu, Search } from "lucide-react";
-import { brand, mainNav } from "@/config/site";
+import { brand, mainNav, naqeshniUrl } from "@/config/site";
 
 /** Server-rendered header. The mobile menu is a native <details>, so navigation works without client JavaScript. */
 export function SiteHeader() {
@@ -29,6 +29,9 @@ export function SiteHeader() {
         </nav>
 
         <div className="flex items-center gap-2">
+          <a href={naqeshniUrl} className="inline-flex min-h-11 shrink-0 items-center rounded-full bg-[#15803d] px-4 text-sm font-semibold text-white hover:bg-[#166534]">
+            ناقشني
+          </a>
           <Link
             href="/search"
             aria-label="بحث في قاعدة المعرفة"

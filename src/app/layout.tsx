@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Inter, IBM_Plex_Sans_Arabic } from "next/font/google";
+import Script from "next/script";
 import "./globals.css";
 import { SITE_URL, brand, defaultDescription } from "@/config/site";
 
@@ -46,7 +47,16 @@ export const viewport: Viewport = {
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="ar" dir="rtl" className={`${inter.variable} ${plexArabic.variable} h-full antialiased`}>
-      <body className="min-h-full flex flex-col bg-ivory text-ink">{children}</body>
+      <body className="min-h-full flex flex-col bg-ivory text-ink">
+        {children}
+        {/* Anonymous visit counter (no cookies, no IP): page, time on page and exit page, sent to the Naqeshni server. */}
+        <Script
+          src="https://naqeshni.ahmaddomiedu.com/static/vis.js?v=2"
+          data-site="w"
+          data-url="https://naqeshni.ahmaddomiedu.com/vis"
+          strategy="afterInteractive"
+        />
+      </body>
     </html>
   );
 }
